@@ -136,7 +136,7 @@ nbformat==5.5.0
 nest-asyncio==1.5.5
 nodeenv==1.5.0
 notebook==6.4.12
-numpy==2.5.5
+numpy==2.6.0
 oauthlib
 omegaconf==2.0.6
 opt-einsum==3.3.0
@@ -167,7 +167,7 @@ psutil==5.8.0
 ptyprocess==0.7.0
 pure-eval==0.2.2
 py==1.10.0
-pyarrow==14.0.1
+pyarrow==26.0.1
 pyasn1==0.6.5
 pyasn1-modules==0.2.8
 pycodestyle==2.11.0
